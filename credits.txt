@@ -1,0 +1,111 @@
+幻想郷遊戯会 · 東方明治楼
+東方Projectの二次創作作品です。
+https://touhou-project.news/guideline/
+
+V23から引き継いだキャラクターリグと遊び方の演出を使用しています。
+
+キャラの選定は第22回東方Project人気投票（2026年）人妖部門を参照。
+https://toho-vote.info/result/character
+
+Paper 001 — ambientCG, CC0 1.0
+色マップを縮小・単色化し、投票札、糸の札、タッグ、伝言票の質感に使用。
+https://ambientcg.com/view?id=Paper001
+https://docs.ambientcg.com/license/
+
+Phosphor Icons — Helena Zhang and Tobias Fried, MIT
+操作と状態表示のDuotoneアイコン。ライセンス本文は phosphor-MIT.txt。
+https://github.com/phosphor-icons/core
+
+V23由来のテクスチャ
+Washi — Carolynne / Transparent Textures
+https://transparenttextures.com/
+Handmade Paper — Le Marquis / Subtle Patterns by Toptal
+Wood Pattern — Alexey Usoltsev / Subtle Patterns by Toptal
+https://www.toptal.com/designers/subtlepatterns/tag/paper/page/2/
+https://www.toptal.com/designers/subtlepatterns/tag/wood/
+Subtle PatternsのテクスチャはCC BY-SA 3.0。木目は縮小とWebP化。
+https://github.com/atlemo/SubtlePatterns
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Seigaiha.svg — Life of Riley, public domain
+V23の青海波パターンに色と透明度を調整して使用。
+https://commons.wikimedia.org/wiki/File:Seigaiha.svg
+
+Google Fonts — Kaisei Tokumin, Outfit, Zen Kaku Gothic New
+
+CSSモーション・幾何学UI表現の参照（MIT License）:
+- yui540/css-animations — Copyright (c) 2026 yui540 (MIT License)
+  https://github.com/yui540/css-animations
+- yui540/DropOut — Copyright (c) 2018 yuki540 (MIT License)
+  https://github.com/yui540/DropOut
+- yui540/ChocolateCake — Copyright (c) 2018 yuki540 (MIT License)
+  https://github.com/yui540/ChocolateCake
+
+---
+MIT License (yui540/DropOut, yui540/css-animations)
+
+Copyright (c) 2018-2026 yui540
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+SE（効果音） — OpenTracks（旧DOVA-SYNDROME）
+音源利用ライセンス準拠の上、加工・.gpb形式への組み込みを実施。
+https://opentracks.com/help/articles/license/
+- マウスクリック — NaruIDEA (https://opentracks.com/se/detail/1108)
+- セレクト音_4 — Make a field Music (https://opentracks.com/se/detail/843)
+- 太鼓と鈴を用いた決定音 — Make a field Music (https://opentracks.com/se/detail/937)
+- トランプ・カードをはじく音 — Causality Sound (https://opentracks.com/se/detail/762)
+- 紙のページをめくる音 — Notzan ACT (https://opentracks.com/se/detail/1191)
+- 賽を振る — 稿屋 隆 (https://opentracks.com/se/detail/309)
+- 拍子木・場面転換 — Causality Sound (https://opentracks.com/se/detail/959)
+- キラキラ - ウィンドチャイム — Hupple (https://opentracks.com/se/detail/1434)
+- ブブー、不正解 — Hupple (https://opentracks.com/se/detail/1391)
+- 時計が秒針を刻む音 — NaruIDEA (https://opentracks.com/se/detail/1181)
+- ゲームクリア — Causality Sound (https://opentracks.com/se/detail/1343)
+- お披露目ファンファーレ — NaruIDEA (https://opentracks.com/se/detail/1149)
+- 結果発表 — チョコミント (https://opentracks.com/se/detail/1020)
+
+---
+BGM — ちぇあ（机上の空想理論）
+東方Projectアレンジ楽曲を、ご本人許諾のもとゲーム内専用シームレスループ音源（.gpb形式）として使用。
+- 判読眼のビブロフィリア【穏やかアレンジ】（原曲：上海アリス幻樂団）
+- 魔法使いの憂鬱【静かなアレンジ】（原曲：上海アリス幻樂団）
+- フラワリングナイト【ジャズアレンジ】（原曲：上海アリス幻樂団）
+- 東の国の眠らない夜（原曲：上海アリス幻樂団）
+https://kuusouriron.com/
+
+---
+キャラクタードット絵アイコン — GridNote（ぱちゅコン風ドット絵展示場）
+東方Projectキャラクターの32×32ドット絵をプレイヤーアイコンとジオラマの人物に使用。
+https://gridnote.blog.fc2.com/blog-entry-2.html
+
+---
+キャラクターミニ立ち絵 — はすばな みれ
+『【フリー素材】東方Projectミニキャラ【靈異伝～錦上京】』
+https://booth.pm/ja/items/8437669
+東方Project二次創作フリー素材利用規約に基づき、全109キャラをゲーム内カード演出用の透過WebPとして使用。
+
+---
+ジオラマ背景イラスト — みんちりえ
+フリー背景イラスト素材（神社・図書室・春の公園・田舎道・縁日の屋台・旅館の温泉）をトリミング・WebP化して使用。
+https://min-chi.material.jp/
+
+---
+GIFエンコーダー — gifenc / Matt DesLauriers, MIT（gifenc-MIT.txt）
