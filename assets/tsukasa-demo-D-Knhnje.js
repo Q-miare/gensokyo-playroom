@@ -15,7 +15,7 @@ var e=`\r
   </div>\r
   <div class="answer-peel">\r
     <div class="ans-base"><span>元のお題キャラ</span><span>（③でめくる）</span></div>\r
-    <div class="ans-paper"><span>元のお題は…</span><b>十六夜咲夜（ズレた！）</b></div>\r
+    <div class="ans-paper"><span>元のお題は…</span><b>十六夜咲夜 → 博麗霊夢</b></div>\r
   </div>\r
 </div>\r
 `;export{e as default};
